@@ -1,3 +1,6 @@
+About this project:
+A full-stack web and desktop application that enables secure user authentication and cryptographic document signing. Users can register/login, generate RSA key pairs stored in a database, digitally sign PDF documents with an embedded QR code and timestamp, and validate document authenticity using signature verification.
+
 How to run the User Registration & Login and User Management System With admin panel Project
 
 1. Download the  zip file
@@ -25,7 +28,3 @@ Credential for user panel :
 
 Username: johndoe12@gamil.com
 Password : Test@12345
-
-For more details visit this url https://phpgurukul.com/user-registration-login-and-user-management-system-with-admin-panel/
-
-You can also drop a mail at phpgurukulteam@gmail.com
